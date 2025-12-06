@@ -1,0 +1,7 @@
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random.shuffle(names)
+
+for name in names:
+    print(name + " is a random person.")
